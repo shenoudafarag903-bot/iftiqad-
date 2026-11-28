@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "8543427590",
+    "project_id": "iftiqad-test",
+    "storage_bucket": "iftiqad-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8543427590:android:515ff8d55aade341faf787",
+        "android_client_info": {
+          "package_name": "com.iftiqad.app2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQAfoSfShg9fyIjMhmPYJMkjwmrbWe5CQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
